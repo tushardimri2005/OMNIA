@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-glass-border;
+  }
+  body {
+    @apply bg-slate-950 text-slate-100 font-display antialiased;
+    background: linear-gradient(135deg, #0f0c29 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-glass-bg backdrop-blur-xl border border-glass-border rounded-2xl;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  }
+  
+  .aurora-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(270, 70%, 60%) 0%, hsl(210, 80%, 65%) 50%, hsl(180, 70%, 55%) 100%);
+  }
+}
+
